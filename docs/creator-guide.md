@@ -29,9 +29,9 @@ Open **Games Library**, choose a game and use **Live Control Centre**. Use **Ope
 | Vertical Spinner | Choose timing and open free entries. The centre position settles on the selected name. Use a portrait scene for a vertical stream. |
 | Last Myth Standing | Set the number eliminated each round. Run rounds manually or turn on automatic advancement. Optional redemption picks people uniformly from the previously eliminated pool once. |
 | Mystery Boxes | Add one entertainment prompt per line. Open a particular box or choose a random unopened one. If repeat prevention is enabled, clear opened boxes when you want to reuse the library. |
-| Tournament Arena | Set single elimination, double elimination or round robin. For manual seeding, move participants into order before starting. Record the winner of each match or choose **Simulate** for entertainment. In round robin, shared highest scores are recorded as joint winners. |
-| Duck Racing | Select a track, duration and visible racer count. The entire eligible pool enters the random order. The overlay shows a limited number of racers and history records the full finishing order. |
-| Quiz Master | Use the question editor or import a JSON pack. Add accepted variants including option letters where appropriate. Viewers answer through comments. The first valid answer per question counts. Scores rank by correct answers, cumulative delivery time and stable participant identifier. The delivery grace period extends the question timer. |
+| Tournament Arena | Set single elimination, double elimination or round robin. For manual seeding, move participants into order before starting. Click a match label to start its countdown. Record the winner or choose **Simulate** for entertainment. In round robin, shared highest scores are recorded as joint winners. |
+| Duck Racing | Select one of eight tracks, duration, weather, racer style, camera presentation and visible racer count. The entire eligible pool enters the random order. The overlay shows a limited number of racers and history records the full finishing order. |
+| Quiz Master | Use the question editor or import a JSON pack. Add accepted variants including option letters where appropriate. Viewers answer through comments. The first valid answer per question counts. Optional tie-breaker questions are reserved for the leaders. Remaining ties rank by cumulative delivery time and stable participant identifier. The delivery grace period extends the question timer. |
 | Myths Plinko | Set the peg count and add a prompt for each landing zone. The ball follows a fixed path after the game starts. Use the outcomes for free entertainment and conversation. |
 
 ## Participants
@@ -40,9 +40,9 @@ Paste usernames, import a TXT file or import a CSV with a `username` column and 
 
 ## Overlay, theme and sound studios
 
-In Overlay Studio, choose landscape, portrait, square or custom dimensions. Select an element, drag its label to move it or drag its corner to resize. You can also enter coordinates and dimensions with the keyboard. Turn on safe-area guides in the editor to keep important text clear of stream controls. Add a permitted PNG, JPEG or WebP as the wheel logo or background and enable the relevant element.
+In Overlay Studio, choose landscape, portrait, square or custom dimensions. Select an element, drag its label to move it or drag its corner to resize. You can also enter coordinates, opacity, scale, layer and dimensions with the keyboard. Turn on safe-area guides and grid snapping to line up elements. Lock an element to protect it from dragging. Export a layout copy and import it on another computer. Add a permitted PNG, JPEG or WebP as the wheel logo or background and enable the relevant element.
 
-Theme Studio includes 18 palettes. Choose one or edit its five colours, then save it. Export an applied theme as a versioned JSON file and use **Import theme** to share it. Imported theme files carry palette information.
+Theme Studio includes 18 built-in themes. Choose one or edit its colours, display font, wheel frame, particles and winner reveal. Export an applied theme as a versioned JSON file and use **Import theme** to share it. Import your artwork separately in Overlay Studio.
 
 Sound Studio lets you preview and replace built-in sounds with WAV, MP3 or Ogg files. Control each audio group and choose a single output. If you use OBS and LIVE Studio simultaneously with overlay audio enabled in both, mute one capture source. Use Performance quality or reduced motion if your stream machine needs it.
 
