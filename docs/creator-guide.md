@@ -27,7 +27,7 @@ Open **Games Library**, choose a game and use **Live Control Centre**. Use **Ope
 
 | Game | Host workflow |
 | --- | --- |
-| Wheel of Myths | Set timing, winner count and repeat rules, then select **Spin wheel**. For large pools the wheel draws from all eligible entrants and presents a smaller set of names. The final pointer aligns with the first selected winner. |
+| Wheel of Myths | Set timing, winner count and entry thresholds in **Game settings**, then select **Open entries** or add names manually. Search **Wheel entries** on the host screen. The list locks to the eligible names when you select **Spin wheel**. |
 | Vertical Spinner | Choose timing and open free entries. The centre position settles on the selected name. Use a portrait scene for a vertical stream. |
 | Last Myth Standing | Set the number eliminated each round. Run rounds manually or turn on automatic advancement. Optional redemption picks people uniformly from the previously eliminated pool once. |
 | Mystery Boxes | Add one entertainment prompt per line. Open a particular box or choose a random unopened one. If repeat prevention is enabled, clear opened boxes when you want to reuse the library. |
@@ -37,6 +37,12 @@ Open **Games Library**, choose a game and use **Live Control Centre**. Use **Ope
 | Myths Plinko | Set the peg count and add a prompt for each landing zone. The ball follows a fixed path after the game starts. Use the outcomes for free entertainment and conversation. |
 
 ## Participants
+
+**Wheel of Myths** starts in **Host only** mode. Your host preview shows the spin and winner while the browser source stays blank. Use **Show overlay** in Live Control Centre when you choose to share the wheel.
+
+Under **Wheel entry rules**, set the number of taps, matching comments or shares needed to qualify. A viewer who meets any enabled threshold gets one entry. A value of `0` turns a route off. Rules are locked once you open entries. Select **Restart** to change them for the next round.
+
+Set a separate **Diamonds per thank-you** threshold to acknowledge supporters in the host controls. At a threshold of 100, the host sees two acknowledgements for a viewer who reaches the milestone twice. Myths counts the completed gift or streak once, using the Diamond value reported by TikFinity. The draw uses one equal, free entry per eligible viewer.
 
 Paste usernames, import a TXT file or import a CSV with a `username` column and an optional `group` column. Use the pool position control for manual tournament seeding. Search and sort by username or group. A session exclusion affects the current pool. The blocklist also affects future entries. Save a pool for reuse or export it to CSV. If the game removes winners, enable re-entry in Settings only when your rules allow them to enter again.
 
@@ -79,5 +85,6 @@ The UK Gambling Commission distinguishes free draws and prize competitions from 
 
 ## Changelog
 
+- **0.1.0-dev.3**. Added the host-only wheel, searchable entries, configurable free qualification and repeat gift thank-yous.
 - **0.1.0-dev.2**. Added a dedicated **Copy LIVE Studio link** button that includes the local URL suffix.
 - **0.1.0-dev.1**. Initial development build with local games, SQLite storage, separation of LIVE and Test workspaces, overlay and customisation studios, and Windows packaging.
