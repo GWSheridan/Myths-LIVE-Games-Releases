@@ -13,11 +13,13 @@ The first-time wizard opens on the first launch. Choose a theme, connect TikFini
 1. Open TikFinity Desktop on the same computer. Connect it to your own TikTok LIVE in TikFinity and enable the local Event API.
 2. In Myths, open **Settings → TikFinity Desktop**. Use `ws://localhost:21213/` unless you changed the local port. Save, then select **Connect TikFinity**.
 3. Send a genuine comment and check the most recent event time. A socket connection means that TikFinity is reachable. LIVE activity appears when the app receives a supported event.
-4. Copy the **Current game** link from Overlay Studio. Its default address is `http://127.0.0.1:4780/overlay`. Use this link for all games. Copy individual game or widget links for a dedicated scene.
+4. Select **Current game** in Overlay Studio and copy the link for your streaming app. This source follows the current game. Select a game or widget to copy a link for a dedicated scene.
 
-In **OBS**, add a **Browser Source**, paste the URL and match the canvas dimensions. Leave the source’s audio enabled if you want game sound in the broadcast. [OBS Browser Source guide](https://obsproject.com/kb/browser-source)
+In **OBS**, select **Copy OBS link**, add a **Browser Source**, paste the URL and match the canvas dimensions. The default address is `http://127.0.0.1:4780/overlay`. Leave the source’s audio enabled if you want game sound in the broadcast. [OBS Browser Source guide](https://obsproject.com/kb/browser-source)
 
-In **TikTok LIVE Studio**, use **Link Source** if your account offers it. If it is unavailable, open **Fullscreen LIVE preview** and capture the separate overlay window using Window Capture. Press Escape to leave fullscreen. Rehearse before going LIVE to confirm the crop and audio on your own account. The overlay browser link and capture window use the LIVE workspace. Use the in-app preview to rehearse Test Mode privately.
+In **TikTok LIVE Studio**, select **Copy LIVE Studio link**, add a **Link** source and paste the full URL ending in `#tiktok.studio`. The default address is `http://127.0.0.1:4780/overlay#tiktok.studio`. Select **Preview** to check the picture, then select **Add source**. Turn on **Custom resolution** if needed and set it to match your Overlay Studio layout.
+
+If Link is unavailable, open **Fullscreen LIVE preview**, press Escape to switch to windowed mode, then add **Myths LIVE Games Overlay** as a **Window capture** source. Leave the overlay window open. The browser link and capture window show the LIVE workspace. Use the in-app preview to rehearse Test Mode privately. [TikTok LIVE Studio source guide](https://www.tiktok.com/live/studio/help/article/Get-started-with-your-first-LIVE/Whats-a-source?lang=en)
 
 ## Run a game
 
@@ -62,6 +64,7 @@ Check Application Updates for a configured release feed. The app verifies the si
 
 - **No LIVE events**. Ensure TikFinity Desktop is connected to your live room and its Event API is enabled. If it loses its connection, Myths retries. Send a fresh chat comment before starting a public round.
 - **Overlay unavailable**. Save a free port in Settings and update any browser source URLs. A loopback link opens only on your streaming computer.
+- **LIVE Studio says “Enter correct URL”**. Copy the LIVE Studio link again and include `#tiktok.studio` at the end. Keep Myths LIVE Games open on the same computer.
 - **Overlay appears empty**. Check whether it is hidden, whether the source is for a different game and whether the browser source is enabled.
 - **No sound**. Check Master mute, the configured output and the streaming app’s audio mixer. Browser autoplay behaviour varies. Use the desktop preview output if that works better with your capture setup.
 - **Recovered game**. An interrupted game reopens paused. Select Resume or Cancel. Its committed random result is stored locally before the reveal.
@@ -76,4 +79,5 @@ The UK Gambling Commission distinguishes free draws and prize competitions from 
 
 ## Changelog
 
+- **0.1.0-dev.2**. Added a dedicated **Copy LIVE Studio link** button that includes the local URL suffix.
 - **0.1.0-dev.1**. Initial development build with local games, SQLite storage, separation of LIVE and Test workspaces, overlay and customisation studios, and Windows packaging.
